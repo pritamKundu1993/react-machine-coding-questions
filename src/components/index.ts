@@ -10,3 +10,4 @@ export { default as MaxCharacterCount } from './MaxCharacterCount/MaxCharacterCo
 export { default as RecipeFilterApp } from './CartSystem/CartSysytem';
 export { default as PasswordStrengthChecker } from './PasswordStrengthChecker/PasswordStrengthChecker';
 export { default as AgeCalculator } from './AgeCalculater/AgeCalculater';
+export { default as PasswordToggle } from './PasswordToggle/PasswordToggle';

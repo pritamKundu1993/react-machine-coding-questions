@@ -8,6 +8,7 @@ import {
     InputFocus,
     MaxCharacterCount,
     PasswordStrengthChecker,
+    PasswordToggle,
     ProgressBar,
     RecipeFilterApp,
 } from './components';
@@ -51,6 +52,8 @@ const App = () => {
             <PasswordStrengthChecker />
             <hr />
             <AgeCalculator />
+            <hr />
+            <PasswordToggle />
         </div>
     );
 };
