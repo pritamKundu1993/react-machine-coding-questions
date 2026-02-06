@@ -1,0 +1,40 @@
+.chips-wrapper {
+    max-width: 600px;
+}
+
+.title {
+    margin-bottom: 8px;
+}
+
+.hint {
+    font-size: 14px;
+    color: #666;
+}
+
+.chips-input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 12px;
+}
+
+.chips-container {
+    display: flex; /* ✅ side by side */
+    gap: 8px;
+    flex-wrap: wrap; /* or nowrap + scroll */
+}
+
+.chip {
+    display: inline-flex;
+    align-items: center;
+    padding: 6px 6px;
+    background: #e0e7ff;
+    border-radius: 16px;
+}
+.cross-button {
+    border: none;
+    background-color: transparent;
+    outline: none;
+    color: rgb(202, 38, 20);
+    font-size: 25px;
+    font-weight: 400;
+}
